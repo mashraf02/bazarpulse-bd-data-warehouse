@@ -220,7 +220,7 @@ export PGPASSWORD='your_password'
 
 ### Step 3: Load Bronze and Silver
 
-Run the ingestion scripts and the Silver SQL from this repository to load the raw data and build `silver.commodity_map` and `silver.dam_prices`.
+Run the DAM ingestion script (`python ingestion/ingest_dam_home.py`), which saves the page and writes `data/samples/dam/dam_items.csv`, then run the Silver SQL to build `silver.commodity_map` and `silver.dam_prices`.
 
 Check that Silver is ready:
 
