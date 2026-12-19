@@ -1,0 +1,36 @@
+item_raw,commodity_key,item_en,category,variant,unit,unit_qty
+আটা-খোলা (প্রতি কেজি),atta_loose,Atta flour,Cereals & flour,loose,kg,1
+চাল স্বর্না-মোটা(প্রতি কেজি),rice_swarna,Rice,Rice,Swarna (coarse),kg,1
+"পাজাম, ব্রি ধান ২৮, ব্রি ধান ২৯ - মাঝারি (প্রতি কেজি)",rice_paijam_brri28_29,Rice,Rice,Paijam / BRRI dhan 28 & 29 (medium),kg,1
+জিরাশাইল-শম্পা কাটারি (সরু) (প্রতি কেজি),rice_jeerashail_sampa,Rice,Rice,Jeerashail / Sampa Katari (fine),kg,1
+ব্রি ধান ৩৪ - সুগন্ধী(প্রতি কেজি),rice_brri34_aromatic,Rice,Rice,BRRI dhan 34 (aromatic),kg,1
+চিনি - আমদানীকৃত(সাদা-খোলা) (প্রতি কেজি),sugar_imported_loose,Sugar,Sugar,imported white (loose),kg,1
+ছোলা(প্রতি কেজি),chickpea,Chickpea,Pulses,,kg,1
+মসুর - মোটা (প্রতি কেজি),lentil_masur_coarse,Lentil (masur),Pulses,coarse,kg,1
+মুগ -মোটা (প্রতি কেজি),mung_coarse,Mung bean,Pulses,coarse,kg,1
+ডিম - ফার্ম সাদা/লাল (প্রতিটি),egg_farm,Egg,Eggs,farm white/red,piece,1
+সয়াবিন-খোলা(১ লিটার),soybean_oil_loose,Soybean oil,Edible oil,loose,litre,1
+সয়াবিন - ১ লিটার বোতল (প্রতি লিটার),soybean_oil_bottle_1l,Soybean oil,Edible oil,1 litre bottle,litre,1
+পামওয়েল - খোলা(১ লিটার),palm_oil_loose,Palm oil,Edible oil,loose,litre,1
+সরিষা - খোলা(১ লিটার),mustard_oil_loose,Mustard oil,Edible oil,loose,litre,1
+পেঁয়াজ - দেশী (প্রতি কেজি),onion_local,Onion,Onion & spices,local,kg,1
+মসলা - রসুন - দেশি(প্রতি কেজি),garlic_local,Garlic,Onion & spices,local,kg,1
+মসলা - রসুন - চায়না(প্রতি কেজি),garlic_china,Garlic,Onion & spices,China,kg,1
+মসলা - আদা - আমদানীকৃত(প্রতি কেজি),ginger_imported,Ginger,Onion & spices,imported,kg,1
+মসলা - কাঁচা মরিচ(প্রতি কেজি),green_chilli,Green chilli,Onion & spices,,kg,1
+সবজি - আলু (প্রতি কেজি),potato,Potato,Vegetables,,kg,1
+সবজি - বেগুন(প্রতি কেজি),brinjal,Brinjal (eggplant),Vegetables,,kg,1
+সবজি - কাঁচা পেঁপে (প্রতি কেজি),green_papaya,Green papaya,Vegetables,,kg,1
+সবজি মিষ্টি কুমড়া (প্রতি কেজি),sweet_pumpkin,Sweet pumpkin,Vegetables,,kg,1
+সবজি - লাউ (প্রতিটি),bottle_gourd,Bottle gourd,Vegetables,,piece,1
+সবজি - শসা (প্রতি কেজি),cucumber,Cucumber,Vegetables,,kg,1
+ফল - কলা(সাগর)(প্রতি ৪ টি),banana_sagar,Banana,Fruit,Sagar,piece,4
+মাছ - রুই(১.৫ কেজি হতে ৪ কেজি) (প্রতি কেজি),rui_fish,Rui (rohu),Fish,fish of 1.5-4 kg,kg,1
+মাছ - কাতল(১.৫ কেজি হতে ৪ কেজি) (প্রতি কেজি),catla_fish,Catla,Fish,fish of 1.5-4 kg,kg,1
+মাছ - পাঙ্গাস(চাষের)(প্রতি কেজি),pangas_farmed,Pangas,Fish,farmed,kg,1
+মাছ - তেলাপিয়া(চাষের)(প্রতি কেজি),tilapia_farmed,Tilapia,Fish,farmed,kg,1
+মোরগ/মুরগী - ব্রয়লার(প্রতি কেজি),broiler_chicken,Chicken (broiler),Poultry,broiler,kg,1
+মোরগ/মুরগী - কক/সোনালী(প্রতি কেজি),cockerel_sonali_chicken,Chicken (cockerel / Sonali),Poultry,cock/Sonali,kg,1
+মোরগ/মুরগী - সোনালী(কালারবার্ড/হাইব্রিড)(প্রতি কেজি),sonali_colourbird_chicken,Chicken (Sonali colour bird),Poultry,colour bird/hybrid,kg,1
+মাংস - গরু(প্রতি কেজি),beef,Beef,Meat,,kg,1
+মাংস - ছাগল(প্রতি কেজি),goat_meat,Goat meat,Meat,,kg,1
