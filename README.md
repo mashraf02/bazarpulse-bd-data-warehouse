@@ -3,7 +3,7 @@
 **A Bangladesh commodity price data warehouse and BI dashboard.**
 BazarPulse BD collects daily retail and wholesale prices of everyday commodities (rice, oil, vegetables, fish, eggs and more) in Dhaka, cleans them, models them into a star schema in PostgreSQL, and presents them in a Power BI dashboard.
 
-![BazarPulse BD Power BI dashboard](docs/image.png)
+![BazarPulse BD Power BI dashboard](docs/powerbi-ss.png)
 
 *Page 1 of the Power BI report: category and price-type slicers, an average-price bar chart, a retail-vs-wholesale spread table, and summary cards (example view with one category selected).*
 
