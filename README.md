@@ -206,8 +206,8 @@ The cards average over whatever is selected. Use them with **one category select
 ### Step 1: Clone and enter the project
 
 ```bash
-git clone <your-repo-url> BazarPulse-BD
-cd BazarPulse-BD
+git clone https://github.com/mashraf02/bazarpulse-bd-data-warehouse.git
+cd bazarpulse-bd-data-warehouse
 ```
 
 ### Step 2: Set up the terminal session
