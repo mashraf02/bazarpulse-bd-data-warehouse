@@ -1,0 +1,12 @@
+# DAM findings
+- URL used:
+- Format (HTML/PDF/Excel/CSV/image):
+- Earliest date available:
+- Latest date available:
+- Retail or wholesale:
+- Markets/districts covered:
+- Commodities (count, language, units):
+- Update frequency / gaps:
+- Terms of use / robots.txt:
+- Sample files saved:
+- Problems:
