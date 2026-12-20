@@ -40,14 +40,7 @@ Food prices matter a great deal in Bangladesh, but the numbers are scattered acr
 
 The project follows the **Medallion architecture**: data moves through three layers, getting cleaner and more business-ready at each step.
 
-```
-   Data sources                Bronze                  Silver                    Gold                   Consumption
- ----------------        ---------------        -----------------        ----------------------      ----------------
-  DAM daily prices  --->   raw, as loaded  --->  cleaned, typed,   --->   star schema:            --->  Power BI
-  World Bank data          (no changes)          de-duplicated,           dim_date                      dashboard
-                                                 English names,           dim_commodity                 (FastAPI planned)
-                                                 quality-checked          fact_price + views
-```
+![BazarPulse BD High Level Architecture](docs/bazarpulse_architecture.png)
 
 | Layer | Purpose | Main objects |
 |-------|---------|--------------|
